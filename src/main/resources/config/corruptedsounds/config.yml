@@ -1,0 +1,34 @@
+# CorruptedSounds Module Configuration
+# This module plays random ambient sounds around players.
+# Disabled by default — set enabled: true to activate.
+
+enabled: false
+
+# How often (in ticks) to play sounds. 200 ticks = 10 seconds.
+interval_ticks: 200
+
+# List of sounds that can play randomly.
+# Use Bukkit Sound enum names (uppercase).
+sounds:
+  - ENTITY_MACE_CRITICAL_ATTACK
+  - ENTITY_CREEPER_PRIMED
+  - ENTITY_GENERIC_EXPLODE
+  - BLOCK_STONE_BREAK
+  - BLOCK_STONE_PLACE
+  - ENTITY_ZOMBIE_AMBIENT
+  - ENTITY_SKELETON_AMBIENT
+  - ENTITY_WITHER_AMBIENT
+  - ENTITY_ENDERMAN_SCREAM
+  - ENTITY_WARDEN_EMERGE
+
+# Volume range (0.0 - 1.0)
+volume_min: 0.3
+volume_max: 0.8
+
+# Pitch range (0.5 - 2.0)
+pitch_min: 0.6
+pitch_max: 1.4
+
+# Distance from player in blocks to spawn sounds
+spawn_radius_min: 5
+spawn_radius_max: 20

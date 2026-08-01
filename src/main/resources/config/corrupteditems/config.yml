@@ -1,0 +1,11 @@
+# CorruptedItems Module Configuration
+enabled: true
+
+# Default corruption duration (in days) for items not explicitly configured
+default_corruption_duration_days: 7
+
+# How often (in ticks, 20 ticks = 1 second) to scan players' inventories for expired items
+scan_interval_ticks: 1200
+
+# Whether to send a message when a player picks up a corrupted item
+show_pickup_messages: true

@@ -1,0 +1,29 @@
+name: Corruption
+version: 2.0.0
+main: dev.opencraft.corruption.CorruptionPlugin
+api-version: '1.21'
+description: Fully configurable item corruption system — corruption timers, enchantment restrictions, special properties, and ambient corrupted sounds.
+authors:
+  - OpenCode
+
+commands:
+  corruption:
+    description: Main Corruption plugin command
+    usage: /<command> <reload|give|check|guide|sounds>
+
+permissions:
+  corruption.reload:
+    description: Reload all corruption configs
+    default: op
+  corruption.give:
+    description: Give corrupted items to players
+    default: op
+  corruption.check:
+    description: Check corruption info on held item
+    default: true
+  corruption.guide:
+    description: Generate config guide
+    default: op
+  corruption.sounds.reload:
+    description: Reload corrupted sounds config
+    default: op

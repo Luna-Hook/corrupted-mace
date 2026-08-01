@@ -1,0 +1,19 @@
+# Mace corruption configuration
+material: MACE
+enabled: true
+
+# Corruption duration in days
+corruption_duration_days: 7
+
+# Enchantment restrictions for this item
+enchantments:
+  # Available modes: blocklist, probability, weighted
+  mode: blocklist
+
+  # BLOCKLIST mode: list enchantments that CANNOT be applied
+  blocked:
+    - MENDING
+    - UNBREAKING
+
+# Special properties (set to null or omit if not needed)
+special: {}
